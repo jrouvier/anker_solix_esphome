@@ -12,8 +12,10 @@ ESP32-C3 that only relays messages between that controller and Anker's cloud.
 This component makes the module speak the same serial protocol to the
 controller and exposes what it learns as ESPHome entities.
 
-> [!WARNING]
-> **This is not a plug-in integration. Read this before going any further.**
+# ⚠️ DANGER: RISK OF ELECTROCUTION, FIRE AND DEATH
+
+> [!CAUTION]
+> **This is not a plug-in integration. Read all of this before going any further.**
 >
 > - You must **open the power station** and flash the ESP32-C3 module over a
 >   serial connection. The unit contains a 1 kWh battery and mains-voltage
