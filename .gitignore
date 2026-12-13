@@ -1,0 +1,7 @@
+# ESPHome build output and local credentials
+.esphome/
+secrets.yaml
+# Flash dumps contain per-device credentials. Never commit them.
+*.bin
+__pycache__/
+.DS_Store
