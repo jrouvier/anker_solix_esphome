@@ -22,7 +22,7 @@ esphome:
   friendly_name: ${friendly_name}
   project:
     name: jrouvier.anker-solix-c1000-gen2
-    version: "0.7.0"
+    version: "0.0.1"
   min_version: 2026.11.0
   # Sub-devices: Home Assistant shows each as its own device under this one.
   devices:
